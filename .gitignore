@@ -32,3 +32,6 @@ qa/
 
 # WorkBuddy 内部数据
 .workbuddy/
+
+# local temp build output
+dist-old-tmp/
