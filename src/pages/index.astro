@@ -1,0 +1,171 @@
+---
+/**
+ * 首页（路由 "/"）。
+ * 个人主页：简介 Hero、最新文章、精选项目、FAQ。
+ * 文案与数据分散在 src/config/pages/，占位内容待替换。
+ */
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import CtaBand from "@/components/sections/CtaBand.astro";
+import Faq from "@/components/sections/Faq.astro";
+import Button from "@/components/ui/Button.astro";
+import Container from "@/components/ui/Container.astro";
+import SplitText from "@/components/about/SplitText.astro";
+import { faq } from "@/config/pages/home";
+import { siteConfig } from "@/config/site";
+import { projects } from "@/config/pages/projects";
+
+const posts = (await getCollection("blog"))
+  .sort((a, b) => b.data.date.localeCompare(a.data.date))
+  .slice(0, 3);
+
+const demoTarget = siteConfig.liveDemo.href.startsWith("http")
+  ? { target: "_blank", rel: "noopener" }
+  : {};
+---
+
+<BaseLayout>
+  <section class="relative isolate overflow-hidden rounded-b-[32px]">
+    <div
+      class="pointer-events-none absolute inset-0 -z-10"
+      style="background:
+        radial-gradient(45% 75% at 0% 100%, rgb(123 175 249), rgb(158 197 250 / 0.7) 45%, rgb(200 222 251 / 0)),
+        radial-gradient(50% 60% at 55% 105%, rgb(127 211 203), rgb(171 228 221 / 0.6) 50%, rgb(208 240 234 / 0)),
+        radial-gradient(55% 90% at 100% 35%, rgb(224 238 160), rgb(232 243 194 / 0.75) 50%, rgb(240 247 222 / 0)),
+        #ecf7f1;"
+      aria-hidden="true"
+    >
+    </div>
+    <div class="mx-auto flex max-w-[928px] flex-col items-start px-4 pt-16 pb-20 text-left sm:items-center sm:px-6 sm:pt-24 sm:pb-28 lg:px-6 lg:py-[160px]">
+      <p class="mb-4 text-sm font-medium tracking-[0.12em] text-body uppercase">
+        Personal Site · 个人网站
+      </p>
+      <SplitText
+        as="h1"
+        mode="chars"
+        trigger="load"
+        delay={0.15}
+        stagger={0.03}
+        class="text-[clamp(2.75rem,1.78rem+4.13vw,5.5rem)] leading-[1.02] font-normal tracking-[-0.045em] text-subtle lg:tracking-[-0.055em]"
+        text={[
+          { text: "你好，我是" },
+          { text: siteConfig.name, class: "font-medium text-ink-2", break: true },
+        ]}
+      />
+      <SplitText
+        text="（占位简介）欢迎来到我的个人网站：这里记录我的博客文章、作品展示和知识库。替换这段话为你的真实介绍。"
+        mode="words"
+        trigger="load"
+        delay={0.3}
+        stagger={0.025}
+        class="mt-5 max-w-[670px] text-lg leading-[30px] text-body sm:text-xl sm:leading-8"
+      />
+      <div class="mt-8 flex w-full flex-wrap justify-start gap-3 sm:justify-center max-sm:grid max-sm:grid-cols-2">
+        <Button href="/projects" size="xl" class="shadow-none">查看我的作品</Button>
+        <Button
+          href={siteConfig.liveDemo.href}
+          {...demoTarget}
+          variant="outline"
+          size="xl"
+          class="rounded-[18px] border-ink-2/25 bg-white/20 text-ink hover:bg-white/50"
+        >
+          {siteConfig.liveDemo.label}
+        </Button>
+      </div>
+    </div>
+  </section>
+
+  <section class="pt-16 pb-6 sm:pt-24">
+    <Container>
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 class="text-3xl font-medium tracking-tight text-ink-2 sm:text-4xl">最新文章</h2>
+        <Button href="/blog" variant="outline" size="md">全部文章 →</Button>
+      </div>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          posts.map((post) => (
+            <a
+              href={`/blog/${post.id}/`}
+              class="group flex flex-col overflow-hidden rounded-xl bg-surface transition hover:shadow-md"
+            >
+              <div class="aspect-[16/9] overflow-hidden bg-subtle/20">
+                <Image
+                  src={post.data.image}
+                  alt={post.data.imageAlt}
+                  widths={[640, 960]}
+                  sizes="(min-width: 1024px) 400px, 100vw"
+                  class="size-full object-cover transition group-hover:scale-[1.03]"
+                  loading="lazy"
+                />
+              </div>
+              <div class="flex flex-1 flex-col gap-2 p-5">
+                <p class="text-xs font-medium text-body">
+                  {post.data.category} · {post.data.date}
+                </p>
+                <h3 class="text-lg font-medium text-ink-2 group-hover:underline">{post.data.title}</h3>
+                <p class="text-sm leading-6 text-body line-clamp-3">{post.data.excerpt}</p>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+    </Container>
+  </section>
+
+  <section class="pt-16 pb-6 sm:pt-24">
+    <Container>
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 class="text-3xl font-medium tracking-tight text-ink-2 sm:text-4xl">精选项目</h2>
+        <Button href="/projects" variant="outline" size="md">全部作品 →</Button>
+      </div>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          projects.slice(0, 3).map((project) => (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener"
+              class="group flex flex-col rounded-xl bg-surface p-6 transition hover:shadow-md"
+            >
+              <span
+                class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-sm font-bold text-ink-2"
+                style={`background: ${project.tone};`}
+              >
+                {project.name.charAt(0)}
+              </span>
+              <h3 class="mt-4 text-lg font-medium text-ink-2 group-hover:underline">{project.name}</h3>
+              <p class="mt-2 flex-1 text-sm leading-6 text-body">{project.description}</p>
+              <p class="mt-4 flex flex-wrap gap-2">
+                {project.tech.map((t) => (
+                  <span class="rounded-full bg-subtle/15 px-2.5 py-1 text-xs text-body">{t}</span>
+                ))}
+              </p>
+            </a>
+          ))
+        }
+      </div>
+    </Container>
+  </section>
+
+  <section class="pt-16 pb-6 sm:pt-24">
+    <Container>
+      <a
+        href="/docs/"
+        class="group flex flex-col justify-between gap-6 rounded-xl p-8 sm:flex-row sm:items-center"
+        style="background: #ecf7f1;"
+      >
+        <div>
+          <h2 class="text-2xl font-medium tracking-tight text-ink-2 sm:text-3xl">知识库</h2>
+          <p class="mt-2 max-w-[560px] text-body">
+            （占位文案）基于 Starlight 搭建的知识库，整理学习笔记、教程与技术文档。
+          </p>
+        </div>
+        <span class="text-lg font-medium text-ink-2 group-hover:underline">进入知识库 →</span>
+      </a>
+    </Container>
+  </section>
+
+  <Faq content={faq} />
+  <CtaBand />
+</BaseLayout>
