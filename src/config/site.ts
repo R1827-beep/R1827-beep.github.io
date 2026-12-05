@@ -44,6 +44,7 @@ export const siteConfig = {
     main: [
       { label: "关于我", href: "/about" },
       { label: "作品", href: "/projects" },
+      { label: "团队", href: "/team" },
       { label: "博客", href: "/blog" },
       { label: "知识库", href: "/docs/" },
     ],
@@ -52,6 +53,7 @@ export const siteConfig = {
       { label: "首页", href: "/" },
       { label: "关于我", href: "/about" },
       { label: "作品", href: "/projects" },
+      { label: "团队", href: "/team" },
       { label: "博客", href: "/blog" },
       { label: "知识库", href: "/docs/" },
       { label: "隐私政策", href: "/privacy-policy" },
@@ -68,6 +70,7 @@ export const siteConfig = {
         links: [
           { label: "关于我", href: "/about" },
           { label: "作品", href: "/projects" },
+          { label: "团队", href: "/team" },
           { label: "博客", href: "/blog" },
           { label: "知识库", href: "/docs/" },
         ],
