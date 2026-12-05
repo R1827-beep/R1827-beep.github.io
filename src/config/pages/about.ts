@@ -84,31 +84,31 @@ export const history = {
   },
   milestones: [
     {
-      year: "2022",
+      year: "2018",
       title: "习武启蒙",
       text: "四岁开始系统训练，练出迎难而上的韧性。",
       progress: 1 / 6,
     },
     {
-      year: "2024",
+      year: "2025",
       title: "进入明湾",
       text: "成为深圳明湾学校创校生，认下校训「明德自由，奔流不息」。",
       progress: 2 / 6,
     },
     {
-      year: "2025",
+      year: "2026",
       title: "与魔法师同行",
       text: "从 DeepSeek 到 Codebuddy，做出 AR 校园导览、双语泳池预约系统。",
       progress: 3 / 6,
     },
     {
-      year: "2025",
+      year: "2026",
       title: "微光黑客松",
       text: "两天两夜做出「鸟圳」，让同学认识深圳的鸟。",
       progress: 4 / 6,
     },
     {
-      year: "2025",
+      year: "2026",
       title: "河套学院夏令营",
       text: "入选腾讯 × 河套学院科创夏令营，和团队做像素沙盒游戏，负责与 Kimi 对话、推演游戏机制。",
       progress: 5 / 6,

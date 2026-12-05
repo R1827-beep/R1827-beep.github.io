@@ -48,6 +48,8 @@ export const projects = [
     highlight: "腾讯 × 河套学院科创夏令营",
     link: null,
     repo: null,
+    image: "/images/projects/tencent-loop-demo.jpg",
+    imageAlt: "深圳河套学院 × 腾讯展示 game.zbcc.top 游戏联机体验",
     tone: "#d1c3fb",
   },
   {
