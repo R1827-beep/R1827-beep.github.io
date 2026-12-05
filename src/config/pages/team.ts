@@ -39,21 +39,23 @@ export const teamMeta = {
     description: "我们一起做过和正在做的项目。",
     items: [
       {
-        name: "深圳海草床网页游戏",
-        description: "海洋保护互动科普，用互动游戏认识海草床「水下森林」。",
-        tech: ["HTML/CSS/JS", "网页交互"],
+        name: "鸟圳 · 深圳本土鸟类养成",
+        description:
+          "腾讯微光黑客松两天两夜的团队作品：一款记录深圳本土鸟类的养成小游戏，让同学在玩里认识黑脸琵鹭与白鹭。",
+        tech: ["小程序", "养成玩法", "科普内容"],
         link: null,
         repo: null,
-        tone: "#c5eeec",
+        tone: "#c8defb",
       },
       {
-        name: "明湾校园 AR 实景导览",
-        description: "校园沉浸式导览，让入校访客跟着手机走遍校园。",
-        tech: ["WebAR", "3D", "定位"],
+        name: "像素沙盒游戏",
+        description:
+          "腾讯 × 河套学院科创夏令营团队项目，我负责与 Kimi 对话推演机制：资源循环、成长曲线与重复可玩性。",
+        tech: ["游戏机制设计", "Kimi", "沙盒玩法"],
         link: null,
         repo: null,
-        image: "/images/projects/mingwan-miniprogram-toolbox.png",
-        imageAlt: "明湾学校小程序「校园工具箱」与 AR 漫游截图",
+        image: "/images/projects/tencent-loop-demo.jpg",
+        imageAlt: "深圳河套学院 × 腾讯展示 game.zbcc.top 游戏联机体验",
         tone: "#d1c3fb",
       },
     ],
