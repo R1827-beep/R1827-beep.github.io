@@ -11,13 +11,13 @@ import { eyebrowIcons } from "@/config/pages/shared";
 export const meta = {
   title: "关于我",
   description:
-    "Su Weichao 的个人介绍：背景、技能与经历。（占位文案，待替换）",
+    "Richard SU 的个人介绍：背景、技能与经历。（占位文案，待替换）",
 };
 
 export const hero = {
   /** Two-tone heading: first part grey, second part dark (each part on its own line on wide screens). */
   titleMuted: "你好，我是",
-  title: "苏伟超（占位）",
+  title: "Richard SU",
   description:
     "一名开发者 / 创作者（占位简介，请替换为你的真实自我介绍：你是谁、在做什么、对什么感兴趣）。",
   primary: { label: "联系我", href: siteConfig.cta.href },

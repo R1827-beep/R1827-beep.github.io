@@ -31,7 +31,7 @@ export const teamMeta = {
     description: "（占位文案）以下是团队成员的简介，替换为真实信息即可。",
     items: [
       {
-        name: "苏伟超（占位）",
+        name: "Richard SU",
         role: "队长 / 开发",
         bio: "【占位简介】一句话介绍：负责什么、擅长什么。",
         tone: "#c8defb",

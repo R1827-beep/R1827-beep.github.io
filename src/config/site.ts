@@ -17,8 +17,8 @@ export type FooterColumn = { title: string; links: NavLink[] };
 
 const year = new Date().getFullYear();
 /** TODO: 换成你的真实姓名/昵称 */
-const name = "Su Weichao";
-const legalName = "Su Weichao";
+const name = "Richard SU";
+const legalName = "Richard SU";
 
 export const siteConfig = {
   name,
@@ -26,15 +26,15 @@ export const siteConfig = {
   /** Public URL – set `site` in astro.config.mjs (or the SITE_URL env var). */
   url: (import.meta.env.SITE ?? "https://r1827-beep.github.io").replace(/\/$/, ""),
   /** Default title for the home page and pages without their own title. */
-  title: "Su Weichao · 个人网站",
+  title: "Richard SU · 个人网站",
   description:
-    "Su Weichao 的个人网站：关于我、博客文章、作品展示与知识库。（占位文案，待替换）",
-  /** TODO: 换成你的真实邮箱 */
-  email: "hello@example.com",
+    "Richard SU 的个人网站：关于我、博客文章、作品展示与知识库。（占位文案，待替换）",
+  
+  email: "032002@mingwanschool.org.cn",
   locale: "zh_CN",
 
   /** Main call to action, used in the header and mobile menu. */
-  cta: { label: "联系我", href: "mailto:hello@example.com" },
+  cta: { label: "联系我", href: "mailto:032002@mingwanschool.org.cn" },
 
   /** Hero 区的次要按钮：指向 GitHub 主页。TODO: 换成真实链接。 */
   liveDemo: { label: "GitHub", href: "https://github.com/R1827-beep" },
@@ -79,7 +79,7 @@ export const siteConfig = {
         title: "联系",
         links: [
           { label: "GitHub", href: "https://github.com/R1827-beep" },
-          { label: "Email", href: "mailto:hello@example.com" },
+          { label: "Email", href: "mailto:032002@mingwanschool.org.cn" },
         ],
       },
       {
