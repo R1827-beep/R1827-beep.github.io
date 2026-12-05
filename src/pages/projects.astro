@@ -7,6 +7,8 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import CtaBand from "@/components/sections/CtaBand.astro";
 import Container from "@/components/ui/Container.astro";
 import SplitText from "@/components/about/SplitText.astro";
+import { Image } from "astro:assets";
+import { getImage } from "@/lib/images";
 import { projectsMeta, projects } from "@/config/pages/projects";
 ---
 
@@ -52,6 +54,18 @@ import { projectsMeta, projects } from "@/config/pages/projects";
         {
           projects.map((project) => (
             <article class="group flex flex-col rounded-xl bg-surface p-6 transition hover:shadow-md">
+              {project.image && (
+                <div class="mb-5 overflow-hidden rounded-lg">
+                  <Image
+                    src={getImage(project.image)}
+                    alt={project.imageAlt ?? project.name}
+                    widths={[480, 800, 1200]}
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-[1.03]"
+                    loading="lazy"
+                  />
+                </div>
+              )}
               <span
                 class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-sm font-bold text-ink-2"
                 style={`background: ${project.tone};`}

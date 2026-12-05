@@ -57,6 +57,8 @@ export const projects = [
     highlight: "服务校园开放日与新生",
     link: null,
     repo: null,
+    image: "/images/projects/mingwan-miniprogram-toolbox.png",
+    imageAlt: "明湾学校小程序「校园工具箱」与 AR 漫游截图",
     tone: "#f3f8e0",
   },
   {
@@ -66,6 +68,8 @@ export const projects = [
     highlight: "校园场景真实落地",
     link: null,
     repo: null,
+    image: "/images/projects/swimbook-bilingual-login.jpg",
+    imageAlt: "泳安智约 / SwimBook 中英双语登录页截图",
     tone: "#c8defb",
   },
 ];

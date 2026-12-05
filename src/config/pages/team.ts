@@ -52,6 +52,8 @@ export const teamMeta = {
         tech: ["WebAR", "3D", "定位"],
         link: null,
         repo: null,
+        image: "/images/projects/mingwan-miniprogram-toolbox.png",
+        imageAlt: "明湾学校小程序「校园工具箱」与 AR 漫游截图",
         tone: "#d1c3fb",
       },
     ],

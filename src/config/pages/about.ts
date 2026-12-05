@@ -33,8 +33,8 @@ export const story = {
   highlight:
     "AI 可以演算奔赴星辰大海的轨道，但决定飞船驶向何方、我们为何奔赴远方的，永远是人类心底滚烫的热爱与初心。",
   photos: [
-    { src: "/images/about/story-clinician.png", alt: "占位图片 1，可替换为个人照片" },
-    { src: "/images/about/story-consultation.png", alt: "占位图片 2，可替换为个人照片" },
+    { src: "/images/about/robotics-workshop.jpg", alt: "在科创工坊组装机器人装置" },
+    { src: "/images/about/mingwan-founding-student.jpg", alt: "明湾学校「时光邮筒」前的创校生合影" },
   ],
 };
 
