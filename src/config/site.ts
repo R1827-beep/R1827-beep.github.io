@@ -26,9 +26,9 @@ export const siteConfig = {
   /** Public URL – set `site` in astro.config.mjs (or the SITE_URL env var). */
   url: (import.meta.env.SITE ?? "https://r1827-beep.github.io").replace(/\/$/, ""),
   /** Default title for the home page and pages without their own title. */
-  title: "Richard SU · 个人网站",
+  title: "Richard SU · Young Builder｜眼里有星光，脚下踏坦途",
   description:
-    "Richard SU 的个人网站：关于我、博客文章、作品展示与知识库。（占位文案，待替换）",
+    "Richard SU（苏炜超）的个人网站：用 AI 和代码做温暖产品的少年创客。Stay true. Stay curious. Flow like the sea.",
   
   email: "032002@mingwanschool.org.cn",
   locale: "zh_CN",

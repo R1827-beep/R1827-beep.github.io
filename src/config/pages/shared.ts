@@ -22,8 +22,8 @@ export const playIcon = {
 
 export const ctaBand = {
   eyebrow: { label: "保持联系", icon: eyebrowIcons.hourglass, tone: "mint" as const },
-  title: "欢迎来找我\n聊聊想法与合作。",
-  description: "（占位文案）可以通过邮箱或 GitHub 联系我，期待与你交流。",
+  title: "眼里有星光，脚下踏坦途。\n欢迎来找我聊聊。",
+  description: "可以通过邮箱或 GitHub 联系我，期待与你交流想法与合作。",
   primary: { label: "联系我", href: siteConfig.cta.href },
   secondary: siteConfig.liveDemo,
   /** Background photo in src/assets/images. */

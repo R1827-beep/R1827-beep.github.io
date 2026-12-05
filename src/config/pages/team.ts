@@ -1,80 +1,58 @@
 /**
  * 团队页文案（路由 "/team"）。
- * ------------------------------------------------------------
- * 包含：团队介绍、成员卡片、团队项目。
- * 直接编辑下面的数组即可增删成员/项目。
- *
- * ⚠️ 全部为占位内容，待替换，见根目录 TODO-补充信息清单.md / 补充信息表格.md。
+ * ------------------------------------------------------------ 
+ * 内容来源：Richard SU 补充信息表格（2026-12-05）。其余成员待补。
  */
 
 export const teamMeta = {
   seo: {
     title: "团队",
-    description: "我的团队介绍与团队项目。（占位文案，待替换）",
+    description: "超牛公司 · 一群想用技术做点真东西的少年。",
   },
   hero: {
     titleMuted: "我们的",
     title: "团队",
-    description: "（占位文案）一支一起做项目的小团队：介绍我们是谁、在做什么、一起做过什么。",
+    description: "超牛公司 · 一群想用技术做点真东西的少年。",
   },
   intro: {
-    eyebrowLabel: "团队介绍",
     title: "我们是谁",
     paragraphs: [
-      "【占位段落 1】介绍团队背景：团队名称、来自哪里、成立/组队的原因。",
-      "【占位段落 2】介绍团队方向：大家共同感兴趣的技术/领域，平时怎么协作。",
+      "我们在明湾和各类 PBL、黑客松里认识，因为都想把想法做成能跑的产品而聚在一起。",
+      "关注 AI 应用、海洋保护与校园场景；分工做事、认真复盘，也接受落选。",
     ],
-    highlight: "【占位高亮句】用一句话概括团队的目标或口号。",
+    highlight: "敢想，更敢动手试错。",
   },
   members: {
     title: "团队成员",
-    description: "（占位文案）以下是团队成员的简介，替换为真实信息即可。",
+    description: "更多伙伴介绍补充中。",
     items: [
       {
-        name: "Richard SU",
-        role: "队长 / 开发",
-        bio: "【占位简介】一句话介绍：负责什么、擅长什么。",
+        name: "苏炜超 Richard Su",
+        role: "发起人 / 产品与 AI",
+        bio: "把想法变成能用的东西。",
         tone: "#c8defb",
-      },
-      {
-        name: "占位成员二",
-        role: "占位角色（如：设计）",
-        bio: "【占位简介】一句话介绍：负责什么、擅长什么。",
-        tone: "#c5eeec",
-      },
-      {
-        name: "占位成员三",
-        role: "占位角色（如：产品）",
-        bio: "【占位简介】一句话介绍：负责什么、擅长什么。",
-        tone: "#d1c3fb",
-      },
-      {
-        name: "占位成员四",
-        role: "占位角色（如：运营）",
-        bio: "【占位简介】一句话介绍：负责什么、擅长什么。",
-        tone: "#f3f8e0",
       },
     ],
   },
   projects: {
     title: "团队项目",
-    description: "（占位文案）我们一起做过/正在做的项目。",
+    description: "我们一起做过和正在做的项目。",
     items: [
       {
-        name: "占位团队项目一",
-        description: "【占位描述】例如：一起开发的××，解决了××问题，我负责××部分。",
-        tech: ["占位技术 1", "占位技术 2"],
-        link: "https://example.com",
-        repo: "https://github.com/R1827-beep",
-        tone: "#c8defb",
+        name: "深圳海草床网页游戏",
+        description: "海洋保护互动科普，用互动游戏认识海草床「水下森林」。",
+        tech: ["HTML/CSS/JS", "网页交互"],
+        link: null,
+        repo: null,
+        tone: "#c5eeec",
       },
       {
-        name: "占位团队项目二",
-        description: "【占位描述】再来一个团队项目的简介。",
-        tech: ["占位技术 1", "占位技术 2"],
-        link: "https://example.com",
-        repo: "https://github.com/R1827-beep",
-        tone: "#c5eeec",
+        name: "明湾校园 AR 实景导览",
+        description: "校园沉浸式导览，让入校访客跟着手机走遍校园。",
+        tech: ["WebAR", "3D", "定位"],
+        link: null,
+        repo: null,
+        tone: "#d1c3fb",
       },
     ],
   },

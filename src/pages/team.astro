@@ -107,14 +107,20 @@ import { teamMeta } from "@/config/pages/team";
                   <span class="rounded-full bg-subtle/15 px-2.5 py-1 text-xs text-body">{t}</span>
                 ))}
               </p>
-              <p class="mt-5 flex gap-4 text-sm font-medium">
-                <a href={project.link} target="_blank" rel="noopener" class="text-ink-2 underline underline-offset-4">
-                  在线访问 →
-                </a>
-                <a href={project.repo} target="_blank" rel="noopener" class="text-body underline underline-offset-4">
-                  源码仓库
-                </a>
-              </p>
+              {(project.link || project.repo) && (
+                <p class="mt-5 flex gap-4 text-sm font-medium">
+                  {project.link && (
+                    <a href={project.link} target="_blank" rel="noopener" class="text-ink-2 underline underline-offset-4">
+                      在线访问 →
+                    </a>
+                  )}
+                  {project.repo && (
+                    <a href={project.repo} target="_blank" rel="noopener" class="text-body underline underline-offset-4">
+                      源码仓库
+                    </a>
+                  )}
+                </p>
+              )}
             </article>
           ))
         }

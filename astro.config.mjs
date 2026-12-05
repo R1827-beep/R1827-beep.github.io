@@ -29,9 +29,10 @@ export default defineConfig({
       },
       sidebar: [
         { label: "知识库首页", slug: "docs" },
-        { label: "快速上手", slug: "docs/getting-started" },
-        { label: "笔记写作示例", slug: "docs/writing-notes" },
-        { label: "常用资源", slug: "docs/resources" },
+        { label: "青少年 AI 实践笔记", slug: "docs/ai-practice-notes" },
+        { label: "明湾校训解读", slug: "docs/mingwan-motto" },
+        { label: "别做被数据束缚的木偶", slug: "docs/not-a-puppet" },
+        { label: "海洋保护科普", slug: "docs/ocean-birds" },
       ],
     }),
     mdx(),
