@@ -43,8 +43,8 @@ export const projects = [
   {
     name: "像素沙盒游戏",
     description:
-      "一款像素沙盒游戏，我负责与 Kimi 对话推演机制：资源循环、成长曲线与重复可玩性。",
-    tech: ["游戏机制设计", "Kimi", "沙盒玩法"],
+      "一款像素沙盒游戏，我负责与 WorkBuddy 对话推演机制：资源循环、成长曲线与重复可玩性。",
+    tech: ["游戏机制设计", "WorkBuddy", "沙盒玩法"],
     highlight: "腾讯 × 河套学院科创夏令营",
     link: null,
     repo: null,
