@@ -9,11 +9,11 @@ import { siteConfig } from "@/config/site";
 export const blogPage = {
   seo: {
     title: "博客",
-    description: "记录我的想法、技术和项目进展。（占位文案，待替换）",
+    description: "记录我做项目的经过、踩过的坑，和一些还不成熟的思考。",
   },
   hero: {
     title: "博客\n文章",
-    description: "记录我的想法、技术和项目进展。（占位文案，待替换）",
+    description: "记录我做项目的经过、踩过的坑，和一些还不成熟的思考。",
   },
   /**
    * Category tabs. The first one shows every post; the others match the
@@ -27,11 +27,11 @@ export const blogPage = {
   loadMore: "加载更多文章",
   empty: "该分类下还没有文章。",
   newsletter: {
-    title: "订阅我的新文章",
-    description: "每月一封邮件，随时退订。",
+    title: "喜欢这些文章？",
+    description: "欢迎来信聊聊项目、想法，或者只是打个招呼。",
     label: "邮箱地址",
     placeholder: "you@example.com",
-    button: "订阅",
+    button: "给我写信",
     success: "订阅成功！请留意下一封邮件。",
     error: "请输入有效的邮箱地址。",
   },
