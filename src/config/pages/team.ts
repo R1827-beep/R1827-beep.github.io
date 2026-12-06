@@ -48,6 +48,17 @@ export const teamMeta = {
         tone: "#c8defb",
       },
       {
+        name: "天然植物仿生水基多糖超滑材料",
+        description:
+          "深圳零一学院 Talent Youth Pi 夏令营小组研究（成员：Ryan Zhang、Richard Su，导师 Prof. Jianing Wu）：从罗勒籽与莼菜粘液提取水基超滑凝胶，甘油-水体系调黏度、茶多酚抑菌（MIC 0.001%–0.01%），面向肠胃镜等体内设备的安全润滑方案，获「技术黑马 Tech Pioneer Award」。",
+        tech: ["材料科学", "仿生", "实验设计"],
+        link: null,
+        repo: null,
+        image: "/images/projects/x-institute-super-slippery.jpg",
+        imageAlt: "零一学院研究海报：天然植物仿生水基多糖超滑材料",
+        tone: "#c5eeec",
+      },
+      {
         name: "像素沙盒游戏",
         description:
           "腾讯 × 河套学院科创夏令营团队项目，我负责与 WorkBuddy 对话推演机制：资源循环、成长曲线与重复可玩性。",
