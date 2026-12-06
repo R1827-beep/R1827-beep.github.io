@@ -28,6 +28,8 @@ export const projects = [
     highlight: "腾讯微光黑客松 · 两天两夜从 0 到 1",
     link: null,
     repo: null,
+    image: "/images/projects/niaozhen-brochure-front.jpg",
+    imageAlt: "鸟圳三折页：深圳鸟类科普小程序游戏，Hack Doooooog 舰队出品",
     tone: "#c8defb",
   },
   {
@@ -36,8 +38,10 @@ export const projects = [
       "用互动游戏认识海草床「水下森林」，把海洋保护讲给更多人听。",
     tech: ["HTML/CSS/JS", "网页交互"],
     highlight: "WAIC UP! 香港科学园展出",
-    link: null,
+    link: "https://r1827-beep.github.io/seagrass-city/",
     repo: null,
+    image: "/images/projects/seagrass-simulation-title.jpg",
+    imageAlt: "海草床退化模拟游戏标题画面：海草床退化模拟 · A City's Choice",
     tone: "#c5eeec",
   },
   {
