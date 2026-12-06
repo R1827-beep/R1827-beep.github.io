@@ -16,9 +16,15 @@ import { faq } from "@/config/pages/home";
 import { siteConfig } from "@/config/site";
 import { projects } from "@/config/pages/projects";
 
-const posts = (await getCollection("blog"))
-  .sort((a, b) => b.data.date.localeCompare(a.data.date))
-  .slice(0, 3);
+// 首页「最新文章」：取最新两篇，第三篇固定展示零一学院超滑材料博客。
+const pinnedSlug = "x-institute-super-slippery";
+const sorted = (await getCollection("blog")).sort((a, b) =>
+  b.data.date.localeCompare(a.data.date),
+);
+const pinned = sorted.find((p) => p.id === pinnedSlug);
+const posts = pinned
+  ? [...sorted.filter((p) => p.id !== pinnedSlug).slice(0, 2), pinned]
+  : sorted.slice(0, 3);
 
 const demoTarget = siteConfig.liveDemo.href.startsWith("http")
   ? { target: "_blank", rel: "noopener" }
