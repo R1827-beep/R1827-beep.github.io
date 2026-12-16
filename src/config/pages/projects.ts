@@ -63,8 +63,8 @@ export const projects = [
     highlight: "服务校园开放日与新生",
     link: null,
     repo: null,
-    image: "/images/projects/mingwan-miniprogram-toolbox.png",
-    imageAlt: "明湾学校小程序「校园工具箱」与 AR 漫游截图",
+    image: "/images/projects/mingwan-miniprogram-home.png",
+    imageAlt: "明湾学校小程序首页：校园工具箱快捷入口（校园地图、生活服务、常用信息、AR 漫游）",
     tone: "#f3f8e0",
   },
   {
