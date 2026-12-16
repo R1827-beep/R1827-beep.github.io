@@ -45,6 +45,8 @@ export const teamMeta = {
         tech: ["小程序", "养成玩法", "科普内容"],
         link: null,
         repo: null,
+        image: "/images/projects/niaozhen-brochure-front.jpg",
+        imageAlt: "鸟圳三折页封面：深圳鸟类科普小程序游戏，Hack Doooooog 舰队出品",
         tone: "#c8defb",
       },
       {
