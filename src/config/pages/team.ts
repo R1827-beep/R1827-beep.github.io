@@ -61,9 +61,9 @@ export const teamMeta = {
       {
         name: "像素沙盒游戏",
         description:
-          "腾讯 × 河套学院科创夏令营团队项目，我负责与 WorkBuddy 对话推演机制：资源循环、成长曲线与重复可玩性。",
-        tech: ["游戏机制设计", "WorkBuddy", "沙盒玩法"],
-        link: null,
+          "腾讯 × 河套学院科创夏令营团队科普项目，2D 开放世界沙盒：元素发现、合成、卡牌对战与联机体验。我负责与 WorkBuddy 对话推演机制：资源循环、成长曲线与重复可玩性。现已在河套服务器上线试玩。",
+        tech: ["游戏机制设计", "WorkBuddy", "沙盒玩法", "联机"],
+        link: "https://47.76.80.118",
         repo: null,
         image: "/images/projects/tencent-loop-demo.jpg",
         imageAlt: "深圳河套学院 × 腾讯展示 game.zbcc.top 游戏联机体验",
