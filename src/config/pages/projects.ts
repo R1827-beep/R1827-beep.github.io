@@ -23,8 +23,8 @@ export const projects = [
   {
     name: "鸟圳 · 深圳本土鸟类养成",
     description:
-      "一款记录深圳本土鸟类的养成小游戏，让同学在玩里认识黑脸琵鹭与白鹭。",
-    tech: ["小程序", "养成玩法", "科普内容"],
+      "一款记录深圳本土鸟类的养成小游戏，让同学在玩里认识黑脸琵鹭与白鹭。程序现放在 Swift Playgrounds 的「我的 App」里。",
+    tech: ["小程序", "Swift Playgrounds", "养成玩法", "科普内容"],
     highlight: "腾讯微光黑客松 · 两天两夜从 0 到 1",
     link: null,
     repo: null,
@@ -50,7 +50,7 @@ export const projects = [
       "一款像素沙盒游戏，我负责与 WorkBuddy 对话推演机制：资源循环、成长曲线与重复可玩性。",
     tech: ["游戏机制设计", "WorkBuddy", "沙盒玩法"],
     highlight: "腾讯 × 河套学院科创夏令营",
-    link: null,
+    link: "https://game.y1-xiaoxiao.top",
     repo: null,
     image: "/images/projects/tencent-loop-demo.jpg",
     imageAlt: "深圳河套学院 × 腾讯展示 game.zbcc.top 游戏联机体验",

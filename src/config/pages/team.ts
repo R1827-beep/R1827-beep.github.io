@@ -41,8 +41,8 @@ export const teamMeta = {
       {
         name: "鸟圳 · 深圳本土鸟类养成",
         description:
-          "腾讯微光黑客松两天两夜的团队作品：一款记录深圳本土鸟类的养成小游戏，让同学在玩里认识黑脸琵鹭与白鹭。",
-        tech: ["小程序", "养成玩法", "科普内容"],
+          "腾讯微光黑客松两天两夜的团队作品：一款记录深圳本土鸟类的养成小游戏，让同学在玩里认识黑脸琵鹭与白鹭。程序现放在 Swift Playgrounds 的「我的 App」里。",
+        tech: ["小程序", "Swift Playgrounds", "养成玩法", "科普内容"],
         link: null,
         repo: null,
         image: "/images/projects/niaozhen-brochure-front.jpg",
@@ -65,7 +65,7 @@ export const teamMeta = {
         description:
           "腾讯 × 河套学院科创夏令营团队科普项目，2D 开放世界沙盒：元素发现、合成、卡牌对战与联机体验。我负责与 WorkBuddy 对话推演机制：资源循环、成长曲线与重复可玩性。",
         tech: ["游戏机制设计", "WorkBuddy", "沙盒玩法", "联机"],
-        link: "https://47.76.80.118",
+        link: "https://game.y1-xiaoxiao.top",
         repo: null,
         image: "/images/projects/tencent-loop-demo.jpg",
         imageAlt: "深圳河套学院 × 腾讯展示 game.zbcc.top 游戏联机体验",
